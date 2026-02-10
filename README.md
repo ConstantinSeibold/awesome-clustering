@@ -1,6 +1,6 @@
 # Awesome Clustering [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
-*Last updated 18.06.2025.*
+*Last updated 10.02.2026.*
 
 **NOTE: This is an open-ended list. If you feel some method is missing or some new one is around, you are more than welcome to contribute :smile:**
 
@@ -11,6 +11,7 @@
 	- [Surveys](#surveys)
 	- [Theory](#theory)
 	- [Methods](#methods)
+	- [Applied Clustering](#applied-clustering)
 	- [Estimating the number of clusters](#estimating-the-number-of-clusters)
 	- [Frameworks and code](#frameworks-and-code)
 	- [Metrics](#metrics)
@@ -23,18 +24,26 @@
 |------|---------------------------------------------------------|----------------------------------------------------------------------------------------|-----------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1999 | Jain, Anil K., M. Narasimha Murty, and Patrick J. Flynn | Data clustering: a review                    | ACM computing surveys (CSUR)   | [Link](https://dl.acm.org/doi/pdf/10.1145/331499.331504)                        |
 | 2005 | Xu, Rui, and Donald Wunsch         | Survey of clustering algorithms              | IEEE Transactions on neural networks                | [Link](https://www.researchgate.net/publication/3303538_Survey_of_Clustering_Algorithms)             |
+| 2007 | Von Luxburg, Ulrike | A tutorial on spectral clustering | Statistics and Computing | [Link](https://link.springer.com/article/10.1007/s11222-007-9033-z) |
 | 2013 | Liu, Yanchi et al. | Understanding and enhancement of internal clustering validation measures | IEEE Transactions on Cybernetics | [Link](https://ieeexplore.ieee.org/abstract/document/6341117)
 | 2015 | Xu, Dongkuan, and Yingjie Tian     | A comprehensive survey of clustering algorithms                   | Annals of data science         | [Link](https://link.springer.com/article/10.1007/S40745-015-0040-1)             |
+| 2018 | Min, Erxue, et al. | A survey of clustering with deep learning: From the perspective of network architecture | IEEE Access | [Link](https://ieeexplore.ieee.org/document/8412085/) |
 | 2022 | Ezugwu, Absalom E., et al.         | A Comprehensive Survey on Deep Clustering: Taxonomy, Challenges, and Future Directions | Engineering Applications of Artificial Intelligence | [Link](https://www.researchgate.net/publication/361323843_A_Comprehensive_Survey_on_Deep_Clustering_Taxonomy_Challenges_and_Future_Directions) |
+| 2024 | Ren, Yazhou, et al. | Deep Clustering: A Comprehensive Survey | IEEE Transactions on Neural Networks and Learning Systems | [Link](https://ieeexplore.ieee.org/document/10585323/) |
 
 
 ## Theory
 | Year | Authors       | Title              | Venue   | Publication Link          |
 |------|------------------------------------|--------------------------------------------------------------------------------------------------------|---------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
 | 2002 | Kleinberg, Jon | An impossibility theorem for clustering | Advances in Neural Information Processing Systems | [Link](https://proceedings.neurips.cc/paper_files/paper/2002/file/43e4e6a6f341e00671e123714de019a8-Paper.pdf) |
-| 2008 | Ackerman and Ben-David | Measures of Clustering Quality: A Working Set of Axioms for Clustering |Advances in Neural Information Processing Systems | [Link](https://proceedings.neurips.cc/paper_files/paper/2008/file/beed13602b9b0e6ecb5b568ff5058f07-Paper.pdf) | 
+| 2008 | Ackerman and Ben-David | Measures of Clustering Quality: A Working Set of Axioms for Clustering |Advances in Neural Information Processing Systems | [Link](https://proceedings.neurips.cc/paper_files/paper/2008/file/beed13602b9b0e6ecb5b568ff5058f07-Paper.pdf) |
 | 2009 | Ackerman and Ben-David | Clusterability: A Theoretical Study |  International Conference on Artificial Intelligence and Statistics, PMLR  | [Link](https://proceedings.mlr.press/v5/ackerman09a/ackerman09a.pdf) |
+| 2009 | Balcan, Maria-Florina, Avrim Blum, and Anupam Gupta | Approximate Clustering without the Approximation | ACM-SIAM Symposium on Discrete Algorithms (SODA) | [Link](https://www.cs.cmu.edu/~avrim/Papers/bbg-clustering-2010.pdf) |
+| 2010 | Kumar, Amit and Ravindran Kannan | Clustering with Spectral Norm and the k-Means Algorithm | IEEE Symposium on Foundations of Computer Science (FOCS) | [Link](https://arxiv.org/abs/1004.1823) |
+| 2016 | Dasgupta, Sanjoy | A cost function for similarity-based hierarchical clustering | ACM Symposium on Theory of Computing (STOC) | [Link](https://arxiv.org/abs/1510.05043) |
 | 2017 | Moseley, Benjamin and Wang, Joshua | Approximation Bounds for Hierarchical Clustering: Average Linkage, Bisecting K-means, and Local Search | Advances in Neural Information Processing Systems | [Link](https://proceedings.neurips.cc/paper_files/paper/2017/file/d8d31bd778da8bdd536187c36e48892b-Paper.pdf) |
+| 2017 | Charikar, Moses and Vaggos Chatziafratis | Approximate Hierarchical Clustering via Sparsest Cut and Spreading Metrics | ACM-SIAM Symposium on Discrete Algorithms (SODA) | [Link](https://arxiv.org/abs/1609.09548) |
+| 2019 | Cohen-Addad, Vincent, et al. | Hierarchical Clustering: Objective Functions and Algorithms | Journal of the ACM | [Link](https://dl.acm.org/doi/abs/10.1145/3321386) |
 
 
 ## Methods
@@ -44,15 +53,63 @@
 | 1963                    | Ward Jr, Joe H.                   | Hierarchical grouping to optimize an objective function     | Journal of the American statistical association              | HAC                 | [Link](https://ia802205.us.archive.org/13/items/cbarchive_33927_astatisticalmethodforevaluatin1902/astatisticalmethodforevaluatin1902.pdf)            | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html)        |
 | 1967                    | Lance, Godfrey N., and William Thomas Williams         | A general theory of classificatory sorting strategies: 1. Hierarchical systems   | The computer journal                    | HAC                 | [Link](https://ia802205.us.archive.org/13/items/cbarchive_33927_astatisticalmethodforevaluatin1902/astatisticalmethodforevaluatin1902.pdf)            | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AgglomerativeClustering.html)        |
 | 1970                    | Cheeger, Jeff.                    | A lower bound for the smallest eigenvalue of the Laplacian  | Problems in analysis                    | Spectral Clustering | [Link](https://www.degruyter.com/document/doi/10.1515/9781400869312-013/pdf?licenseType=restricted)         | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.SpectralClustering.html)             |
+| 1977                    | Dempster, A. P., N. M. Laird, and D. B. Rubin | Maximum likelihood from incomplete data via the EM algorithm | Journal of the Royal Statistical Society: Series B | GMM | [Link](https://rss.onlinelibrary.wiley.com/doi/10.1111/j.2517-6161.1977.tb01600.x) | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.mixture.GaussianMixture.html) |
 | 1982 (proposed in 1957) | Lloyd, Stuart                     | Least squares quantization in PCM      | IEEE transactions on information theory                      | k-means             | [Link](https://hal.science/hal-04614938/document)                 | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html)    |
 | 1996                    | Ester, Martin, et al.             | Density-based spatial clustering of applications with noise | Int. Conf. knowledge discovery and data mining               | DBSCAN              | [Link](https://www.dbs.ifi.lmu.de/Publikationen/Papers/KDD-96.final.frame.pdf)         | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.DBSCAN.html)    |
+| 1996                    | Zhang, Tian, Raghu Ramakrishnan, and Miron Livny | BIRCH: An efficient data clustering method for very large databases | ACM SIGMOD International Conference on Management of Data | BIRCH | [Link](https://dl.acm.org/doi/10.1145/233269.233324) | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.Birch.html) |
+| 1999                    | Ankerst, Mihael, et al.           | OPTICS: Ordering points to identify the clustering structure | ACM SIGMOD International Conference on Management of Data | OPTICS | [Link](https://www.dbs.ifi.lmu.de/Publikationen/Papers/OPTICS.pdf) | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.OPTICS.html) |
+| 2000                    | Shi, Jianbo and Jitendra Malik    | Normalized cuts and image segmentation | IEEE Transactions on Pattern Analysis and Machine Intelligence | NCut | [Link](https://people.eecs.berkeley.edu/~malik/papers/SM-ncut.pdf) | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.SpectralClustering.html) |
 | 2001                    | Ng, Andrew, Michael Jordan, and Yair Weiss             | On spectral clustering: Analysis and an algorithm           | Advances in neural information processing systems            | Spectral Clustering | [Link](https://ai.stanford.edu/~ang/papers/nips01-spectral.pdf)                        | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.SpectralClustering.html)             |
+| 2002                    | Comaniciu, Dorin and Peter Meer    | Mean shift: A robust approach toward feature space analysis | IEEE Transactions on Pattern Analysis and Machine Intelligence | Mean Shift | [Link](https://ieeexplore.ieee.org/document/1000236/) | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.MeanShift.html) |
 | 2006                    | Arthur, David, and Sergei Vassilvitskii                | k-means++: The advantages of careful seeding                | arXiv preprint     | k-means++           | [Link](https://theory.stanford.edu/~sergei/papers/kMeansPP-soda.pdf)                   | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.KMeans.html) (with init="k-means++") |
+| 2007                    | Frey, Brendan J. and Delbert Dueck | Clustering by passing messages between data points | Science | AP | [Link](https://www.science.org/doi/abs/10.1126/science.1136800) | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.AffinityPropagation.html) |
+| 2008                    | Blondel, Vincent D., et al.       | Fast unfolding of communities in large networks | Journal of Statistical Mechanics: Theory and Experiment | Louvain | [Link](https://arxiv.org/abs/0803.0476) | [Code](https://github.com/vtraag/louvain-igraph) |
+| 2010                    | Sculley, D.                       | Web-scale k-means clustering | International Conference on World Wide Web (WWW) | Mini-Batch K-Means | [Link](https://dl.acm.org/doi/10.1145/1772690.1772862) | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.MiniBatchKMeans.html) |
 | 2013                    | Campello, Ricardo JGB, Davoud Moulavi, and Jörg Sander | Density-based clustering based on hierarchical density estimates                 | Pacific-Asia conference on knowledge discovery and data mining                    | HDBSCAN             | [Link](https://www.researchgate.net/publication/315508524_hdbscan_Hierarchical_density_based_clustering)    | [Code](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.HDBSCAN.html)   |
 | 2013                    | Elhamifar, Ehsan, and René Vidal  | Sparse subspace clustering: Algorithm, theory, and applications                  | IEEE transactions on pattern analysis and machine intelligence                    | SSC                 | [Link](https://arxiv.org/abs/1203.1005)      | [Code](https://github.com/abhinav4192/sparse-subspace-clustering-python)                 |
+| 2016                    | Xie, Junyuan, Ross Girshick, and Ali Farhadi | Unsupervised deep embedding for clustering analysis | International Conference on Machine Learning (ICML) | DEC | [Link](https://arxiv.org/abs/1511.06335) | [Code](https://github.com/XifengGuo/DEC-keras) |
+| 2016                    | Yang, Jianwei, Devi Parikh, and Dhruv Batra | Joint unsupervised learning of deep representations and image clusters | IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) | JULE | [Link](https://arxiv.org/abs/1604.03628) | [Code](https://github.com/jwyang/JULE.torch) |
+| 2017                    | Chang, Jianlong, et al.           | Deep adaptive image clustering | IEEE/CVF International Conference on Computer Vision (ICCV) | DAC | [Link](https://openaccess.thecvf.com/content_iccv_2017/html/Chang_Deep_Adaptive_Image_ICCV_2017_paper.html) | [Code](https://github.com/vector-1127/DAC) |
+| 2017                    | Hu, Weihua, et al.                | Learning discrete representations via information maximizing self-augmented training | International Conference on Machine Learning (ICML) | IMSAT | [Link](https://arxiv.org/abs/1702.08720) | [Code](https://github.com/weihua916/imsat) |
+| 2017                    | Jiang, Zhuxi, et al.              | Variational deep embedding: An unsupervised and generative approach to clustering | International Joint Conference on Artificial Intelligence (IJCAI) | VaDE | [Link](https://arxiv.org/abs/1611.05148) | [Code](https://github.com/slim1017/VaDE) |
+| 2017                    | Guo, Xifeng, et al.               | Improved deep embedded clustering with local structure preservation | International Joint Conference on Artificial Intelligence (IJCAI) | IDEC | [Link](https://www.ijcai.org/proceedings/2017/0243.pdf) | [Code](https://github.com/XifengGuo/IDEC) |
 | 2019                    | Sarfraz, Saquib, Vivek Sharma, and Rainer Stiefelhagen | Efficient parameter-free clustering using first neighbor relations               | Proceedings of the IEEE/CVF conference on computer vision and pattern recognition | FINCH               | [Link](https://openaccess.thecvf.com/content_CVPR_2019/papers/Sarfraz_Efficient_Parameter-Free_Clustering_Using_First_Neighbor_Relations_CVPR_2019_paper.pdf)              | [Code](https://github.com/ssarfraz/FINCH-Clustering)                |
+| 2019                    | Ji, Xu, Joao F. Henriques, and Andrea Vedaldi | Invariant information clustering for unsupervised image classification and segmentation | IEEE/CVF International Conference on Computer Vision (ICCV) | IIC | [Link](https://arxiv.org/abs/1807.06653) | [Code](https://github.com/xu-ji/IIC) |
+| 2019                    | Traag, V. A., L. Waltman, and N. J. van Eck | From Louvain to Leiden: guaranteeing well-connected communities | Scientific Reports | Leiden | [Link](https://www.nature.com/articles/s41598-019-41695-z) | [Code](https://github.com/vtraag/leidenalg) |
+| 2020                    | Van Gansbeke, Wouter, et al.      | SCAN: Learning to classify images without labels | European Conference on Computer Vision (ECCV) | SCAN | [Link](https://arxiv.org/abs/2005.12320) | [Code](https://github.com/wvangansbeke/Unsupervised-Classification) |
+| 2021                    | Li, Yunfan, et al.                 | Contrastive clustering | AAAI Conference on Artificial Intelligence | CC | [Link](https://ojs.aaai.org/index.php/AAAI/article/view/17037) | [Code](https://github.com/XLearning-SCU/2021-AAAI-CC) |
 | 2021                    | Sarfraz, Saquib, et al.           | Temporally-weighted hierarchical clustering for unsupervised action segmentation | Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition | TW-FINCH            | [Link](https://openaccess.thecvf.com/content/CVPR2021/papers/Sarfraz_Temporally-Weighted_Hierarchical_Clustering_for_Unsupervised_Action_Segmentation_CVPR_2021_paper.pdf) | [Code](https://github.com/ssarfraz/FINCH-Clustering/tree/master/TW-FINCH)                |
+| 2021                    | Zhong, Huasong, et al.            | Graph contrastive clustering | IEEE/CVF International Conference on Computer Vision (ICCV) | GCC | [Link](https://arxiv.org/abs/2104.01429) | [Code](https://github.com/mynameischaos/GCC) |
+| 2021                    | Tsai, Tsung Wei, Chongxuan Li, and Jun Zhu | MiCE: Mixture of contrastive experts for unsupervised image clustering | International Conference on Learning Representations (ICLR) | MiCE | [Link](https://openreview.net/forum?id=gV3wdEOGy_V) | [Code](https://github.com/TsungWeiTsai/MiCE) |
 | 2022                    | Ronen, Meitar, Shahaf E. Finder, and Oren Freifeld     | Deepdpm: Deep clustering with an unknown number of clusters | Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition | DeepDPM             | [Link](https://openaccess.thecvf.com/content/CVPR2022/papers/Ronen_DeepDPM_Deep_Clustering_With_an_Unknown_Number_of_Clusters_CVPR_2022_paper.pdf)    | [Code](https://github.com/BGU-CS-VIL/DeepDPM)                       |
+| 2022                    | Niu, Chuang, Hongming Shan, and Ge Wang | SPICE: Semantic pseudo-labeling for image clustering | IEEE Transactions on Image Processing | SPICE | [Link](https://arxiv.org/abs/2103.09382) | [Code](https://github.com/niuchuangnn/SPICE) |
+| 2022                    | Huang, Zhizhong, et al.           | Learning representation for clustering via prototype scattering and positive sampling | IEEE Transactions on Pattern Analysis and Machine Intelligence | ProPos | [Link](https://arxiv.org/abs/2111.11821) | [Code](https://github.com/Hzzone/ProPos) |
+
+
+## Applied Clustering
+
+Papers that use clustering as a tool for solving domain-specific problems, rather than proposing fundamentally new clustering algorithms.
+
+### Self-Supervised / Representation Learning
+| Year | Authors | Title | Venue | Publication Link | Code Link |
+|------|---------|-------|-------|------------------|-----------|
+| 2018 | Caron, Mathilde, et al. | Deep clustering for unsupervised learning of visual features | European Conference on Computer Vision (ECCV) | [Link](https://arxiv.org/abs/1807.05520) | [Code](https://github.com/facebookresearch/deepcluster) |
+| 2020 | Asano, Yuki M., Christian Rupprecht, and Andrea Vedaldi | Self-labelling via simultaneous clustering and representation learning | International Conference on Learning Representations (ICLR) | [Link](https://arxiv.org/abs/1911.05371) | [Code](https://github.com/yukimasano/self-label) |
+| 2020 | Caron, Mathilde, et al. | Unsupervised learning of visual features by contrasting cluster assignments | Advances in Neural Information Processing Systems (NeurIPS) | [Link](https://arxiv.org/abs/2006.09882) | [Code](https://github.com/facebookresearch/swav) |
+| 2021 | Li, Junnan, et al. | Prototypical contrastive learning of unsupervised representations | International Conference on Learning Representations (ICLR) | [Link](https://arxiv.org/abs/2005.04966) | [Code](https://github.com/salesforce/PCL) |
+
+### Single-Cell Genomics / Bioinformatics
+| Year | Authors | Title | Venue | Publication Link | Code Link |
+|------|---------|-------|-------|------------------|-----------|
+| 2003 | Monti, Stefano, et al. | Consensus clustering: A resampling-based method for class discovery and visualization of gene expression microarray data | Machine Learning | [Link](https://link.springer.com/article/10.1023/A:1023949509487) | |
+| 2015 | Satija, Rahul, et al. | Spatial reconstruction of single-cell gene expression data | Nature Biotechnology | [Link](https://www.nature.com/articles/nbt.3192) | [Code](https://github.com/satijalab/seurat) |
+| 2019 | Tian, Tian, et al. | Clustering single-cell RNA-seq data with a model-based deep learning approach | Nature Machine Intelligence | [Link](https://www.nature.com/articles/s42256-019-0037-0) | [Code](https://github.com/ttgump/scDeepCluster) |
+
+### Face / Person Clustering
+| Year | Authors | Title | Venue | Publication Link | Code Link |
+|------|---------|-------|-------|------------------|-----------|
+| 2019 | Wang, Zhongdao, et al. | Linkage based face clustering via graph convolution network | IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) | [Link](https://arxiv.org/abs/1903.11306) | [Code](https://github.com/Zhongdao/gcn_clustering) |
+| 2020 | Yang, Lei, et al. | Learning to cluster faces via confidence and connectivity estimation | IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) | [Link](https://arxiv.org/abs/2004.00445) | [Code](https://github.com/yl-1993/learn-to-cluster) |
 
 
 ## Estimating the number of clusters
@@ -61,7 +118,12 @@
 | 1953 | Thorndike, Robert L.               | Who belongs in the family?  | Psychometrika       | Elbow  | [Link](https://www.cambridge.org/core/journals/psychometrika/article/who-belongs-in-the-family/5270D9B37A258A06C7CE7C0A528145F5) |             |
 | 1976 | Hubert and Levin                 | A General Statistical Framework for Assessing Categorical Clustering in Free Recall | Psychological Bulletin         |  C Index | [\[Paper\]](https://psycnet.apa.org/record/1977-20201-001)          | [\[Code\]](https://github.com/johnvorsten/py_cindex) |
 | 1991 | Xie and Beni | A validity measure for fuzzy clustering   | IEEE Transactions on Pattern Analysis and Machine Intelligence | Xie and Beni Index | [\[Paper\]](https://ieeexplore.ieee.org/document/85677) | [\[Code\]](https://search.r-project.org/CRAN/refmans/fclust/html/XB.html) |
+| 2000 | Pelleg, Dan and Andrew W. Moore | X-means: Extending k-means with efficient estimation of the number of clusters | International Conference on Machine Learning (ICML) | X-Means | [Link](https://dl.acm.org/doi/10.5555/645529.657808) | |
 | 2001 | Tibshirani, Robert, Guenther Walther, and Trevor Hastie | Estimating the number of clusters in a data set via the gap statistic | Journal of the royal statistical society | GAP    | [Link](https://tibshirani.su.domains/ftp/gap.pdf)                 | [Code](https://github.com/milesgranger/gap_statistic) |
+| 2003 | Hamerly, Greg and Charles Elkan | Learning the k in k-means | Advances in Neural Information Processing Systems (NeurIPS) | G-Means | [Link](https://proceedings.neurips.cc/paper/2003/hash/234833147b97bb6aed53a8f4f1c7a7d8-Abstract.html) | |
+| 2003 | Sugar, Catherine A. and Gareth M. James | Finding the number of clusters in a dataset: An information-theoretic approach | Journal of the American Statistical Association | Jump Statistic | [Link](https://www.tandfonline.com/doi/abs/10.1198/016214503000000666) | |
+| 2005 | Tibshirani, Robert and Guenther Walther | Cluster validation by prediction strength | Journal of Computational and Graphical Statistics | Prediction Strength | [Link](https://www.tandfonline.com/doi/abs/10.1198/106186005X59243) | |
+| 2012 | Kalogeratos, Argyris and Aristidis Likas | Dip-means: An incremental clustering method for estimating the number of clusters | Advances in Neural Information Processing Systems (NeurIPS) | Dip-Means | [Link](https://proceedings.neurips.cc/paper/2012/file/a8240cb8235e9c493a0c30607586166c-Paper.pdf) | |
 
 
 ## Frameworks and code
@@ -71,9 +133,10 @@
 | pyclustering | python | k-means, x-means birch, bsas, and more | [Docs](https://pyclustering.github.io/docs/0.8.2/html/index.html) | [Code](https://github.com/annoviko/pyclustering) (no more maintenance) |
 | ClusterPy | python | Many partition-based, density-based, and hierarchical clustering algorithms | [Docs](https://github.com/collinleiber/ClustPy) | [Code](https://github.com/collinleiber/ClustPy) |
 | PyIVM | python | Internal clustering validation measures | [Docs](https://github.com/hj-n/pyivm) | [Code](https://github.com/hj-n/pyivm) |
+| Scanpy | python | Louvain, Leiden graph clustering for single-cell analysis | [Docs](https://scanpy.readthedocs.io/) | [Code](https://github.com/scverse/scanpy) |
 
 ## Metrics
-| Year | Authors | Title | Venue | Name | Optimality | Requires Ground Truth | 
+| Year | Authors | Title | Venue | Name | Optimality | Requires Ground Truth |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1971 | Rand                 | Objective Criteria for the evaluation of Clustering methods  [\[Paper\]](https://doi.org/10.2307%2F2284239) [\[Code\]](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.rand_score.html#sklearn.metrics.rand_score)    | Journal of the American Statistical Association | Rand Index (RI)               | ↑          | ✅ |
 | 1973 | Dunn                 | Well-Separated Clusters and Optimal Fuzzy Partitions [\[Paper\]](https://doi.org/10.1080%2F01969727408546059) [\[Code\]](https://lightning.ai/docs/torchmetrics/stable/clustering/dunn_index.html)| Journal Paper | Dunn Index                    | ↑          | ❌ |
@@ -113,4 +176,3 @@
 | 2013 | Martin Bäuml, Makarand Tapaswi, and Rainer Stiefelhagen                | Semi-supervised Learning with Constraints for Person Identification in Multimedia Data | CVPR   | Buffy       | Images                     | [Link](https://openaccess.thecvf.com/content_cvpr_2013/papers/Bauml_Semi-supervised_Learning_with_2013_CVPR_paper.pdf) |               |
 | 2014 | Pierre Baldi, Peter Sadowski, and Daniel Whiteson | Searching for exotic particles in high-energy physics with deep learning               | Nature communications       | HIGGS       | Tabular - Physics features | [Link](https://www.nature.com/articles/ncomms5308)      | [Dataset](https://archive.ics.uci.edu/dataset/280/higgs)                     |
 | 2017 | Han Xiao, Kashif Rasul, and Roland Vollgraf       | Fashion-mnist: a novel image dataset for benchmarking machine learning algorithms      | arXiv Preprint              | FMNIST      | Images                     | [Link](https://arxiv.org/pdf/1708.07747)                | [Dataset](https://github.com/zalandoresearch/fashion-mnist) (or directly from [torchvision](https://pytorch.org/vision/main/datasets.html)) |
-
